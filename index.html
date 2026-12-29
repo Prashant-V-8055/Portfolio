@@ -3,18 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Prashant — Power Platform Developer</title>
-<meta name="description" content="Prashant is a Power Platform Developer with 2+ years building Power Automate flows, Dataverse integrations, and Power Apps Canvas apps. Open to remote roles.">
+<meta name="description" content="Prashant V is a Power Platform Developer with 2+ years building production automation on Power Automate, Power Pages, Dataverse, and Azure — 70+ flows, 100,000+ records processed. Open to remote/hybrid roles.">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Prashant — Power Platform Developer">
-<meta property="og:description" content="2+ years building Power Automate flows, Dataverse integrations, and Power Apps Canvas apps. Open to remote roles.">
+<meta property="og:title" content="Prashant V — Power Platform Developer">
+<meta property="og:description" content="2+ years building production automation on Power Automate, Power Pages, Dataverse, and Azure.">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Prashant — Power Platform Developer">
-<meta name="twitter:description" content="2+ years building Power Automate flows, Dataverse integrations, and Power Apps Canvas apps. Open to remote roles.">
+<meta name="twitter:title" content="Prashant V — Power Platform Developer">
+<meta name="twitter:description" content="2+ years building production automation on Power Automate, Power Pages, Dataverse, and Azure.">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Prashant","jobTitle":"Power Platform Developer","worksFor":{"@type":"Organization","name":"UXL Technologies"},"knowsAbout":["Power Automate","Microsoft Dataverse","Power Apps","Power Fx","Webhooks","REST APIs"],"sameAs":["https://www.linkedin.com/in/prashant-v-76016b257/","https://github.com/Prashant-V-8055"]}
+{"@context":"https://schema.org","@type":"Person","name":"Prashant V","jobTitle":"Power Platform Developer","knowsAbout":["Power Automate","Power Pages","Microsoft Dataverse","Azure Functions","Azure Blob Storage","Azure API Management"],"sameAs":["https://www.linkedin.com/in/prashant-v-76016b257/","https://github.com/Prashant-V-8055"]}
 </script>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+<title>Prashant V — Power Platform Developer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=DM+Sans:wght@700;800&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <style>
 *,*::before,*::after{box-sizing:border-box;}
@@ -59,6 +59,7 @@ body{margin:0;font-family:'Inter',system-ui,-apple-system,"Segoe UI",Roboto,sans
 .icon i{font-size:19px;}
 
 .page-content{padding:0 18px;padding-top:88px;max-width:900px;margin:0 auto;}
+#home{min-height:calc(100svh - 110px);display:flex;flex-direction:column;justify-content:center;}
 .card{
   background:var(--card);border:1px solid var(--border);
   padding:34px 36px;border-radius:16px;margin:28px 0;
@@ -67,9 +68,9 @@ body{margin:0;font-family:'Inter',system-ui,-apple-system,"Segoe UI",Roboto,sans
 h1{font-size:clamp(26px,5vw,36px);margin:0 0 6px;color:var(--text);font-weight:800;}
 h2{font-size:24px;margin:0 0 16px;color:var(--text);font-weight:800;}
 .tagline{color:var(--accent);font-weight:700;font-size:15px;margin-bottom:14px;}
-p{font-size:16px;line-height:1.65;color:var(--muted);margin:0 0 20px;}
+p{font-size:16px;line-height:1.65;color:var(--muted);margin:0 0 14px;}
 
-.btn-row{display:flex;gap:12px;flex-wrap:wrap;}
+.btn-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px;}
 .btn-primary,.btn-outline{
   padding:11px 20px;border-radius:9px;font-weight:700;font-size:14.5px;
   text-decoration:none;display:inline-block;transition:.2s;border:2px solid transparent;
@@ -79,107 +80,79 @@ p{font-size:16px;line-height:1.65;color:var(--muted);margin:0 0 20px;}
 .btn-outline{background:transparent;border-color:var(--border);color:var(--text);}
 .btn-outline:hover{border-color:var(--accent);color:var(--accent);}
 
-.stats-row{display:flex;gap:30px;flex-wrap:wrap;margin-bottom:22px;}
+.stats-row{display:flex;gap:30px;flex-wrap:wrap;margin:18px 0 6px;}
 .stat-item{display:flex;flex-direction:column;}
 .stat-num{font-size:27px;font-weight:800;color:var(--accent);line-height:1.1;}
 .stat-label{font-size:12px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.4px;margin-top:2px;}
 
+#home{background:var(--navy);border:none;box-shadow:0 4px 18px rgba(15,23,42,.06);}
+.availability{color:#9FE6C0;font-size:12px;font-weight:700;letter-spacing:1px;margin-bottom:22px;display:flex;align-items:center;gap:7px;}
+.availability::before{content:"";width:7px;height:7px;border-radius:50%;background:#9FE6C0;display:inline-block;}
+#home h1{font-family:'DM Sans',sans-serif;font-weight:800;font-size:clamp(32px,7vw,54px);line-height:1.14;letter-spacing:-1px;color:#fff;margin:0 0 18px;}
+#home h1 span{color:#9BC3EF;}
+.role-line{color:#C7D4E3;font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:16px;}
+.hero-desc{color:#D7DEE8;font-size:16px;max-width:560px;margin-bottom:4px;}
+#home .btn-outline{border-color:rgba(255,255,255,.35);color:#fff;}
+#home .btn-outline:hover{border-color:#9BC3EF;color:#9BC3EF;}
+#home .stat-num{color:#fff;}
+#home .stat-label{color:#AEBFD4;}
+
 .reveal{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease;}
 .reveal.visible{opacity:1;transform:none;}
 @media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none;transition:none;}}
-
 h2 i{color:var(--accent);margin-right:9px;font-size:20px;}
 
-.project-card{
-  background:var(--card);border:1px solid var(--border);border-radius:14px;padding:26px;margin-bottom:18px;
-}
-.project-head{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;margin-bottom:10px;}
-.project-head h3{margin:0;font-size:19px;color:var(--text);font-weight:800;}
-.status-badge{
-  font-size:12px;font-weight:700;padding:4px 10px;border-radius:20px;
-  background:var(--tag-bg);color:var(--accent);white-space:nowrap;
-}
-.tech-stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
-.tag{
-  background:var(--tag-bg);color:var(--accent);font-size:12.5px;font-weight:700;
-  padding:5px 11px;border-radius:20px;
-}
+.approach-list{margin:4px 0 14px;padding-left:20px;}
+.approach-list li{color:var(--muted);font-size:15px;line-height:1.6;margin-bottom:8px;}
+.approach-list li::marker{color:var(--accent);}
+
+.edu-line{font-size:14.5px;color:var(--muted);margin-top:6px;}
+.edu-line strong{color:var(--text);}
+
 .skill-group{margin-bottom:16px;}
 .skill-group h4{margin:0 0 8px;font-size:13.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;font-weight:700;}
+.tech-stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:0;}
+.tag{background:var(--tag-bg);color:var(--accent);font-size:12.5px;font-weight:700;padding:5px 11px;border-radius:20px;}
 
 .job-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px;margin-bottom:2px;}
 .job-head h3{margin:0;font-size:18px;color:var(--text);font-weight:800;}
 .job-head span{font-size:13.5px;color:var(--muted);font-weight:700;}
 .job-sub{color:var(--accent);font-size:14px;font-weight:700;margin-bottom:14px;}
 .bullet-list{margin:0;padding-left:20px;}
-.bullet-list li{color:var(--muted);font-size:15px;line-height:1.6;margin-bottom:10px;}
+.bullet-list li{color:var(--muted);font-size:15px;line-height:1.6;margin-bottom:8px;}
 .bullet-list li::marker{color:var(--accent);}
 
-.architecture{
-  background:var(--tag-bg);border-radius:10px;padding:14px 16px;font-size:13.5px;
-  font-weight:700;color:var(--accent);text-align:center;margin-bottom:16px;overflow-x:auto;white-space:nowrap;
-}
-
-.services-cards{display:flex;gap:18px;flex-wrap:wrap;}
-.service-card{
-  flex:1;min-width:230px;background:var(--card);border:1px solid var(--border);
-  border-radius:14px;padding:22px;
-}
-.service-card i{color:var(--accent);font-size:22px;margin-bottom:10px;display:block;}
-.service-card h3{margin:0 0 8px;font-size:17px;color:var(--text);font-weight:800;}
-.service-card p{font-size:14.5px;margin:0;}
-
-.contact-form-group{margin-bottom:18px;}
-.contact-form-group label{font-size:14.5px;font-weight:700;color:var(--text);display:block;margin-bottom:6px;}
-.contact-form-group input,.contact-form-group textarea{
-  width:100%;padding:11px 12px;font-size:15px;border:2px solid var(--border);
-  border-radius:9px;background:var(--bg);color:var(--text);font-family:inherit;
-}
-.contact-form-group input:focus,.contact-form-group textarea:focus{outline:none;border-color:var(--accent);}
-textarea{height:130px;resize:vertical;}
-.error{color:#DC2626;font-size:13px;margin:4px 0 0;font-weight:600;min-height:16px;}
-
-.popup{
-  position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.5);
-  display:none;justify-content:center;align-items:center;z-index:9999;
-}
-.popup-content{
-  background:var(--card);color:var(--text);padding:24px 34px;border-radius:14px;
-  text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.3);border-left:6px solid #22C55E;
-}
-.popup-content.error{border-left-color:#DC2626;}
-.popup-icon{font-size:36px;color:#22C55E;}
-.popup-content.error .popup-icon{color:#DC2626;}
+.project-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:24px;margin-bottom:16px;}
+.project-card h3{margin:0 0 6px;font-size:17px;color:var(--text);font-weight:800;}
+.project-card p{font-size:14px;margin-bottom:10px;}
+.project-card ul{margin:0;padding-left:18px;}
+.project-card li{font-size:13.5px;color:var(--muted);margin-bottom:5px;}
 
 footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 0 calc(24px + env(safe-area-inset-bottom,0px));}
 
 @media (max-width:768px){
   .navbar{justify-content:center;}
   .card{padding:26px 20px;}
-  .services-cards{flex-direction:column;}
 }
 @media (max-width:600px){
   .btn-primary,.btn-outline{flex:1;text-align:center;}
 }
 </style>
-<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
 </head>
 <body>
 
-<div id="successPopup" class="popup"><div class="popup-content"><span class="popup-icon">✔</span><p>Message sent successfully</p></div></div>
-<div id="errorPopup" class="popup"><div class="popup-content error"><span class="popup-icon">✖</span><p>Error sending message</p></div></div>
-
 <nav class="navbar">
   <div class="header-left">
-    <!-- <div class="avatar">P</div> -->
-    <img src = "Prashant.jpeg" class ="avatar" />
+    <div class="avatar">P</div>
+    <img src="Prashant.jpeg" class="avatar"> 
     <span class="logo-name">Prashant</span>
   </div>
   <div class="nav-right">
     <a href="#home">Home</a>
     <a href="#about">About</a>
     <a href="#experience">Experience</a>
-    <a href="#services">Services</a>
+    <a href="#skills">Skills</a>
+    <a href="#work">Work</a>
     <a href="#contact">Contact</a>
     <a href="https://www.linkedin.com/in/prashant-v-76016b257/" target="_blank" class="icon"><i class="fab fa-linkedin"></i></a>
     <a href="https://github.com/Prashant-V-8055" target="_blank" class="icon"><i class="fab fa-github"></i></a>
@@ -189,184 +162,180 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 0 calc(2
 <div class="page-content">
 
   <section class="card" id="home">
-    <div class="tagline">POWER PLATFORM DEVELOPER · FULL-STACK DEVELOPER</div>
-    <h1>Hi, I'm Prashant</h1>
-    <p>I build production automation with Power Automate and Dataverse, and full-stack web applications with Next.js, React, and PostgreSQL.</p>
+    <div class="availability">OPEN TO OPPORTUNITIES</div>
+    <h1>Turning business problems<br>into <span>reliable automation.</span></h1>
+    <div class="role-line">Power Platform Developer · Business Process Automation</div>
+    <p class="hero-desc">I understand business processes, design technical solutions, and build reliable production automation systems.</p>
+    <div class="btn-row">
+      <a href="#work" class="btn-primary">Explore My Work</a>
+      <a href="https://www.linkedin.com/in/prashant-v-76016b257/" target="_blank" class="btn-outline">LinkedIn</a>
+    </div>
     <div class="stats-row">
       <div class="stat-item"><span class="stat-num">2+</span><span class="stat-label">Years Experience</span></div>
       <div class="stat-item"><span class="stat-num">70+</span><span class="stat-label">Production Flows</span></div>
       <div class="stat-item"><span class="stat-num">100K+</span><span class="stat-label">Records Processed</span></div>
     </div>
-    <div class="btn-row">
-      <a href="#experience" class="btn-primary">See Experience</a>
-      <a href="#contact" class="btn-outline">Contact Me</a>
-    </div>
   </section>
 
   <section class="card reveal" id="about">
     <h2><i class="fas fa-user"></i>About</h2>
-    <div class="skill-group">
-      <h4>Microsoft Power Platform Developer</h4>
-      <p style="margin-bottom:0;">Software Engineer at UXL Technologies, Bengaluru, building and maintaining 70+ production Power Automate flows across order and offer management. Own the full solution lifecycle — Jira requirements through Dataverse-integrated design, approval, and implementation — including bulk pipelines handling 100,000+ records and a Power Apps Canvas app connected to Dataverse.</p>
-    </div>
-    <div class="skill-group" style="margin-bottom:0;">
-      <h4>Full-Stack Developer</h4>
-      <p style="margin-bottom:0;">Building full-stack web applications with Next.js, React, and PostgreSQL (via Prisma) — currently developing an expense tracking application end-to-end, from database design to deployment on Vercel.</p>
-    </div>
-  </section>
-
-  <section class="card reveal" id="skills">
-    <h2><i class="fas fa-layer-group"></i>Skills</h2>
-    <div class="tagline" style="margin-top:0;">MICROSOFT POWER PLATFORM DEVELOPER</div>
-    <div class="skill-group">
-      <h4>Power Platform</h4>
-      <div class="tech-stack">
-        <span class="tag">Power Automate (Cloud Flows)</span>
-        <span class="tag">Microsoft Dataverse</span>
-        <span class="tag">Power Apps (Canvas)</span>
-        <span class="tag">Power Fx</span>
-        <span class="tag">Solutions (Managed/Unmanaged)</span>
-        <span class="tag">Connection References</span>
-        <span class="tag">Environment Variables</span>
-        <span class="tag">Solution Checker</span>
-        <span class="tag">Environment Migration</span>
-      </div>
-    </div>
-    <div class="skill-group">
-      <h4>Integration & Data</h4>
-      <div class="tech-stack">
-        <span class="tag">Webhooks</span>
-        <span class="tag">REST APIs</span>
-        <span class="tag">HTTP Actions</span>
-        <span class="tag">JSON / Parse JSON</span>
-        <span class="tag">Error Handling & Retry Logic</span>
-      </div>
-    </div>
-    <div class="skill-group">
-      <h4>Tools</h4>
-      <div class="tech-stack">
-        <span class="tag">SharePoint</span>
-        <span class="tag">SQL</span>
-        <span class="tag">Excel</span>
-        <span class="tag">Jira</span>
-        <span class="tag">Git & GitHub</span>
-      </div>
-    </div>
-    <div class="tagline" style="margin-top:10px;">FULL-STACK DEVELOPER</div>
-    <div class="skill-group" style="margin-bottom:0;">
-      <h4>Web Development</h4>
-      <div class="tech-stack">
-        <span class="tag">HTML</span>
-        <span class="tag">CSS</span>
-        <span class="tag">JavaScript</span>
-        <span class="tag">React</span>
-        <span class="tag">Next.js</span>
-        <span class="tag">Node.js</span>
-        <span class="tag">Express</span>
-      </div>
-    </div>
+    <p>Power Platform Developer with 2+ years building production business automation. I work end-to-end — understanding the business problem, designing the solution, and maintaining it in production.</p>
+    <ul class="approach-list">
+      <li>Understand the business problem before writing a single flow</li>
+      <li>Use AI-assisted coding to move faster, then review and validate every implementation myself</li>
+      <li>Build for reliability: error handling, audit trails, and production support</li>
+    </ul>
+    <p class="edu-line"><strong>BE, Computer Science and Engineering</strong> — JSS Academy of Technical Education, Bengaluru</p>
   </section>
 
   <section class="card reveal" id="experience">
     <h2><i class="fas fa-briefcase"></i>Experience</h2>
     <div class="job-head">
-      <h3>Software Engineer</h3>
+      <h3>Software Engineer — Power Platform & Business Automation</h3>
       <span>Oct 2024 – Present</span>
     </div>
     <div class="job-sub">UXL Technologies, Bengaluru</div>
     <ul class="bullet-list">
-      <li>Maintain 70 production Power Automate cloud flows across order management (30) and offer management (40), integrating external systems via webhook-based real-time event triggers</li>
-      <li>Own end-to-end solution design: analyze business requirements from Jira, architect the flow logic, and implement after approval</li>
-      <li>Built bulk data import pipelines processing Excel/file uploads with field-level validation, handling 100,000+ records — valid entries insert directly into Dataverse, invalid ones trigger automated error-notification emails to the uploading user</li>
-      <li>Built Dataverse-integrated transaction processing with validation, status management, and audit/history tracking that captures previous vs. updated values on business-critical field changes</li>
-      <li>Process JSON/API payloads using HTTP actions, Parse JSON, expressions, and data operations across multi-stage order lifecycle events (order received, validated, submitted downstream)</li>
-      <li>Implement flow-level error handling, retry logic, and failure-recovery mechanisms to improve integration reliability</li>
-      <li>Perform manual environment migrations (Dev → Test → Prod) via the Power Apps portal, including managed vs. unmanaged solution handling, Solution Checker validation, and remapping Connection References and Environment Variables across environments</li>
-      <li>Built a Power Apps Canvas app for the order management system as part of a team — owned screens/navigation, forms, galleries with filtering, and validation logic, with controls connected directly to Dataverse tables</li>
-      <li>Triggered Power Automate flows from within the Canvas app using Power Fx (Patch, Filter, LookUp, Collect) and processed the returned responses to drive in-app logic and user feedback</li>
-    </ul>
-
-    <div class="job-head" style="margin-top:30px;">
-      <h3>Full-Stack Developer</h3>
-      <span>Ongoing</span>
-    </div>
-    <div class="job-sub">Independent Project — Expense Tracker</div>
-    <ul class="bullet-list">
-      <li>Building a full-stack expense tracking application — Next.js and React on the frontend, Next.js API routes on the backend</li>
-      <li>Using PostgreSQL for data storage with Prisma as the database access layer</li>
-      <li>Managing version control with Git and GitHub, deploying to Vercel</li>
+      <li>Maintained 70+ production Power Automate flows across order and offer management workflows</li>
+      <li>Analysed Jira requirements and owned end-to-end solution design and implementation</li>
+      <li>Built pipelines validating and importing 100,000+ records into Dataverse</li>
+      <li>Built and maintained a production Power Pages portal integrated with Dataverse</li>
+      <li>Developed Azure Functions for custom logic; used Blob Storage and API Management</li>
+      <li>Implemented Dataverse transaction processing with audit and history tracking</li>
+      <li>Integrated REST APIs and webhooks with error handling and retry logic</li>
+      <li>Managed solution deployment across Dev, Test, and Production environments</li>
     </ul>
   </section>
 
-  <section class="card reveal" id="key-project">
-    <h2><i class="fas fa-diagram-project"></i>Key Project: Order & Offer Management Integration Platform</h2>
-    <div class="architecture">Source System → Power Automate → Centralized System → Webhook Events → Power Automate → Dataverse</div>
-    <ul class="bullet-list">
-      <li>Designed the event-driven integration connecting source order/offer systems to a centralized Dataverse platform</li>
-      <li>Matched incoming webhook events against existing Dataverse transactions and tracked field-level changes with full before/after history</li>
-      <li>Reduced manual monitoring of order lifecycle events and improved traceability of transaction changes across 70 automated workflows</li>
-    </ul>
-  </section>
-
-  <section class="card reveal" id="services">
-    <h2><i class="fas fa-handshake"></i>Services</h2>
-    <div class="services-cards">
-      <div class="service-card">
-        <i class="fas fa-diagram-project"></i>
-        <h3>Power Platform Automation</h3>
-        <p>Power Automate flows and Dataverse-based transaction systems for order/offer management, bulk data validation, and webhook-based system integration.</p>
-      </div>
-      <div class="service-card">
-        <i class="fas fa-code"></i>
-        <h3>Full-Stack Web Development</h3>
-        <p>Web applications using Next.js, React, and PostgreSQL — including database-backed APIs and server-side rendering.</p>
+  <section class="card reveal" id="skills">
+    <h2><i class="fas fa-layer-group"></i>Skills</h2>
+    <div class="skill-group">
+      <h4>Power Platform</h4>
+      <div class="tech-stack">
+        <span class="tag">Power Automate</span>
+        <span class="tag">Power Pages</span>
+        <span class="tag">Dataverse</span>
+        <span class="tag">Solutions</span>
       </div>
     </div>
+    <div class="skill-group">
+      <h4>Azure</h4>
+      <div class="tech-stack">
+        <span class="tag">Azure Functions</span>
+        <span class="tag">Blob Storage</span>
+        <span class="tag">API Management</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h4>Integration</h4>
+      <div class="tech-stack">
+        <span class="tag">REST APIs</span>
+        <span class="tag">Webhooks</span>
+        <span class="tag">JSON</span>
+        <span class="tag">Error Handling</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h4>Business Skills</h4>
+      <div class="tech-stack">
+        <span class="tag">Requirements Analysis</span>
+        <span class="tag">Jira</span>
+        <span class="tag">Solution Design</span>
+        <span class="tag">Production Support</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h4>AI-Assisted Development</h4>
+      <div class="tech-stack">
+        <span class="tag">Prompt Engineering</span>
+        <span class="tag">Code Review</span>
+        <span class="tag">Logic Validation</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h4>Web Fundamentals</h4>
+      <div class="tech-stack">
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">SQL</span>
+        <span class="tag">React (Learning)</span>
+      </div>
+    </div>
+    <div class="skill-group" style="margin-bottom:0;">
+      <h4>Tools</h4>
+      <div class="tech-stack">
+        <span class="tag">Git</span>
+        <span class="tag">GitHub</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="card reveal" id="work">
+    <h2><i class="fas fa-rocket"></i>Selected Work</h2>
+
+    <div class="project-card">
+      <h3>Order & Offer Automation</h3>
+      <p>Production business workflow automation.</p>
+      <ul>
+        <li>70+ production flows maintained</li>
+        <li>Webhook-based integrations</li>
+        <li>Dataverse transaction processing</li>
+        <li>Error handling and history tracking</li>
+      </ul>
+    </div>
+
+    <div class="project-card">
+      <h3>Bulk Data Processing</h3>
+      <p>Large-scale data import and validation.</p>
+      <ul>
+        <li>100,000+ records handled</li>
+        <li>Field-level validation</li>
+        <li>Dataverse integration</li>
+        <li>Automated error notifications</li>
+      </ul>
+    </div>
+
+    <div class="project-card">
+      <h3>Business Portal</h3>
+      <p>Production Power Pages application.</p>
+      <ul>
+        <li>Portal development</li>
+        <li>Dataverse integration</li>
+        <li>Business workflow implementation</li>
+        <li>Production maintenance</li>
+      </ul>
+    </div>
+
+    <div class="project-card">
+      <h3>Azure Integrations</h3>
+      <p>Cloud services supporting business solutions.</p>
+      <ul>
+        <li>Azure Functions</li>
+        <li>Azure Blob Storage</li>
+        <li>Azure API Management</li>
+        <li>API-based integrations</li>
+      </ul>
+    </div>
+
   </section>
 
   <section class="card reveal" id="contact">
     <h2><i class="fas fa-envelope"></i>Let's Connect</h2>
-    <form id="contactForm">
-      <div class="contact-form-group">
-        <label>Name</label>
-        <input type="text" id="name" placeholder="Your name">
-        <p class="error" id="err-name"></p>
-      </div>
-      <div class="contact-form-group">
-        <label>Email</label>
-        <input type="email" id="email" placeholder="your.email@example.com">
-        <p class="error" id="err-email"></p>
-      </div>
-      <div class="contact-form-group">
-        <label>Phone</label>
-        <input type="tel" id="phone" placeholder="9876543210">
-        <p class="error" id="err-phone"></p>
-      </div>
-      <div class="contact-form-group">
-        <label>Message</label>
-        <textarea id="message" placeholder="Your message"></textarea>
-        <p class="error" id="err-message"></p>
-      </div>
-      <button type="submit" class="btn-primary">Send Message</button>
-    </form>
+    <p>Exploring Power Platform Developer and Solutions Engineer opportunities — open to remote/hybrid.</p>
+    <div class="btn-row">
+      <a href="mailto:malipatilprashant2@gmail.com" class="btn-primary">Email Me</a>
+      <a href="https://www.linkedin.com/in/prashant-v-76016b257/" target="_blank" class="btn-outline">LinkedIn</a>
+      <a href="https://github.com/Prashant-V-8055" target="_blank" class="btn-outline">GitHub</a>
+    </div>
   </section>
 
 </div>
 
-<footer>© <span id="year"></span> Prashant · Built with Next.js, in progress</footer>
+<footer>© <span id="year"></span> Prashant V.</footer>
 
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
-
-const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(!prefersReduced && 'IntersectionObserver' in window){
-  const obs = new IntersectionObserver(entries=>{
-    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('visible'); obs.unobserve(e.target); } });
-  }, {threshold:0.15});
-  document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
-}else{
-  document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'));
-}
 
 document.querySelectorAll('a[href^="#"]').forEach(link=>{
   link.addEventListener('click', e=>{
@@ -377,40 +346,15 @@ document.querySelectorAll('a[href^="#"]').forEach(link=>{
   });
 });
 
-const form = document.getElementById("contactForm");
-function showError(id,msg){ document.getElementById(id).textContent = msg; }
-function flashPopup(id){
-  const p = document.getElementById(id);
-  p.style.display="flex";
-  setTimeout(()=>{ p.style.display="none"; }, 2000);
+const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!prefersReduced && 'IntersectionObserver' in window){
+  const obs = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('visible'); obs.unobserve(e.target); } });
+  }, {threshold:0.15});
+  document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+}else{
+  document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'));
 }
-
-form.addEventListener("submit", function(e){
-  e.preventDefault();
-  let name = document.getElementById("name").value.trim();
-  let email = document.getElementById("email").value.trim();
-  let phone = document.getElementById("phone").value.trim();
-  let message = document.getElementById("message").value.trim();
-  let valid = true;
-
-  ["err-name","err-email","err-phone","err-message"].forEach(id=>showError(id,""));
-
-  if(!name){ showError("err-name","Name is required"); valid=false; }
-  if(!email){ showError("err-email","Email is required"); valid=false; }
-  else if(!/\S+@\S+\.\S+/.test(email)){ showError("err-email","Invalid email"); valid=false; }
-  if(phone && !/^[6-9]\d{9}$/.test(phone)){ showError("err-phone","Phone must be like 9876543210"); valid=false; }
-  if(!message){ showError("err-message","Message is required"); valid=false; }
-
-  if(!valid) return;
-
-  try{
-    emailjs.send("service_pvtt3r7","template_rxqme7c",{
-      from_name:name, from_email:email, phone:phone, message:message, subject:name
-    }, "QcFN-demq7Exp4SaW")
-    .then(()=>{ flashPopup("successPopup"); form.reset(); })
-    .catch(()=>{ flashPopup("errorPopup"); });
-  }catch(err){ flashPopup("errorPopup"); }
-});
 </script>
 
 </body>
